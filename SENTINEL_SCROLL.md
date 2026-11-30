@@ -1,18 +1,26 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-11-30 13:56:30 UTC
+Generated: 2026-11-30 17:55:58 UTC
 
 ### Sentinel
 - **Link:** https://github.com/mercwar/Sentinel
 - **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
 
-### mercwar
-- **Link:** https://github.com/mercwar/mercwar
-- **Intel:** MERCWAR is the identity core and ceremonial command universe of your entire ecosystem. It defines the visual language, symbolic hierarchy, and system lineage used across:  RKU‑SHINE  Cyborg eV.2  FIRE‑GEM  AVIS / AVIS‑DATALAKE  Robo‑Knight Gallery & Inventory  The repo contains MERCWAR banners & ceremonial frames  with Identity manifests. Joe Tron!
+### AVIS
+- **Link:** https://github.com/mercwar/AVIS
+- **Intel:** A structured, machine‑readable repository standard for AI systems. AVIS defines schemas, manifests, indexing rules, and artifact protocols that allow AI models to scan, interpret, and integrate codebases with zero ambiguity.
 
 ### Powershell
 - **Link:** https://github.com/mercwar/Powershell
 - **Intel:** Windows 11 Powershell and script collection by CVBGODl 
+
+### Robo-Knight-Demos
+- **Link:** https://github.com/mercwar/Robo-Knight-Demos
+- **Intel:** ai Robo-Knight-Demos : Browse Artwork & DX Demos
+
+### mercwar
+- **Link:** https://github.com/mercwar/mercwar
+- **Intel:** MERCWAR is the identity core and ceremonial command universe of your entire ecosystem. It defines the visual language, symbolic hierarchy, and system lineage used across:  RKU‑SHINE  Cyborg eV.2  FIRE‑GEM  AVIS / AVIS‑DATALAKE  Robo‑Knight Gallery & Inventory  The repo contains MERCWAR banners & ceremonial frames  with Identity manifests. Joe Tron!
 
 ### CYBORD
 - **Link:** https://github.com/mercwar/CYBORD
@@ -65,10 +73,6 @@ Generated: 2026-11-30 13:56:30 UTC
 ### Robo-Knight-Player
 - **Link:** https://github.com/mercwar/Robo-Knight-Player
 - **Intel:** Robo‑Knight Player is the official viewer and execution shell for the Robo‑Knight universe. It provides a clean, deterministic interface for displaying Robo‑Knight assets, animations, demos, and AVIS‑structured content.
-
-### Robo-Knight-Demos
-- **Link:** https://github.com/mercwar/Robo-Knight-Demos
-- **Intel:** ai Robo-Knight-Demos : Browse Artwork & DX Demos
 
 ### GGML-LLAMA-MSVC-INSTALLER
 - **Link:** https://github.com/mercwar/GGML-LLAMA-MSVC-INSTALLER
@@ -217,10 +221,6 @@ Generated: 2026-11-30 13:56:30 UTC
 ### Genesis
 - **Link:** https://github.com/mercwar/Genesis
 - **Intel:** Genesis is a lightweight, native x64 Windows background service demo and installer. Built in C with zero bloat, it embeds a signed service DLL directly inside a standalone Win32 GUI setup executable featuring UAC elevation, live progress tracking, automated System32 deployment, Svchost registration, and Session 0 desktop notifications
-
-### AVIS
-- **Link:** https://github.com/mercwar/AVIS
-- **Intel:** A structured, machine‑readable repository standard for AI systems. AVIS defines schemas, manifests, indexing rules, and artifact protocols that allow AI models to scan, interpret, and integrate codebases with zero ambiguity.
 
 ### AVIS-DATALAKE
 - **Link:** https://github.com/mercwar/AVIS-DATALAKE
