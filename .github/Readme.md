@@ -33,6 +33,7 @@ Welcome to the continuous monitoring and logging matrix for the system environme
 2. **Buffer Merging**: Stack central PHP backend handlers alongside these telemetry C-headers to assemble unified monitoring operations inside your current text window.
 3. **No Database Contamination**: Keep layout states stateless, ensuring zero database authorization strings leak into the streaming compilation buffer.
 ****
+
 # 🛡️ SENTINEL — TELEMETRY & MONITOR GATEWAY
 
 Welcome to the continuous monitoring and logging matrix for the system environment. This repository serves as the diagnostic checkpoint tracking operational stability across all active partitions.
@@ -64,6 +65,7 @@ Where **BEGIN** executes, **SEED** initializes, and **MASTER** transforms,
 #FIRE!END#
 #FIRE!END# DO NOT MODIFY
 ```
+
 Sentinel guarantees:
 
 - **Binary Fidelity** — hardware‑level `#BGIN` / `#!#` validation. [INDEX]  
@@ -121,9 +123,7 @@ Sentinel ensures:
 
 ### **Clone the Archipelago**
 ```bash
-# AUTHORITY: CVBGOD
-# PROTOCOL: BGIN.AVIS.V1.05
-git clone https://github.com
+git clone https://github.com/mercwar/Sentinel
 ```
 
 ### **Hydrate the Toolchain**
