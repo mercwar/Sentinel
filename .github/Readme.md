@@ -1,4 +1,4 @@
-<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://mercwar.github.io/Constellation/index.html">
+aww<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://mercwar.github.io/Constellation/index.html">
 <img 
     src="https://raw.githubusercontent.com/mercwar/Robo-Knight-Gallery/refs/heads/main/Version%207/image_d2a07390.png" 
     alt="Mercwar Constellation" 
@@ -17,7 +17,7 @@
        style="max-width:85%; border-radius:14px; box-shadow:0 6px 20px rgba(0,0,0,0.45);">
 </div>
 
-# 🛡️ SENTINEL — TELEMETRY MATRIX SPECIFICATION
+#### 🛡️ SENTINEL — TELEMETRY MATRIX SPECIFICATION
 
 Welcome to the continuous monitoring and logging matrix for the system environment. This repository serves as the diagnostic checkpoint tracking operational stability across all active partitions.
 
