@@ -16,6 +16,7 @@
        alt="RoboKnight Dreams"
        style="max-width:85%; border-radius:14px; box-shadow:0 6px 20px rgba(0,0,0,0.45);">
 </div>
+
 # 🛡️ SENTINEL — TELEMETRY MATRIX SPECIFICATION
 
 Welcome to the continuous monitoring and logging matrix for the system environment. This repository serves as the diagnostic checkpoint tracking operational stability across all active partitions.
