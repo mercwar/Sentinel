@@ -1,26 +1,46 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-11-30 18:02:51 UTC
-
-### Sentinel
-- **Link:** https://github.com/mercwar/Sentinel
-- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
-
-### AVIS
-- **Link:** https://github.com/mercwar/AVIS
-- **Intel:** A structured, machine‑readable repository standard for AI systems. AVIS defines schemas, manifests, indexing rules, and artifact protocols that allow AI models to scan, interpret, and integrate codebases with zero ambiguity.
-
-### Powershell
-- **Link:** https://github.com/mercwar/Powershell
-- **Intel:** Windows 11 Powershell and script collection by CVBGODl 
+Generated: 2026-12-01 16:25:40 UTC
 
 ### Robo-Knight-Demos
 - **Link:** https://github.com/mercwar/Robo-Knight-Demos
 - **Intel:** ai Robo-Knight-Demos : Browse Artwork & DX Demos
 
+### Powershell
+- **Link:** https://github.com/mercwar/Powershell
+- **Intel:** Windows 11 Powershell and script collection by CVBGODl 
+
+### Sentinel
+- **Link:** https://github.com/mercwar/Sentinel
+- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
+
+### AI-DL
+- **Link:** https://github.com/mercwar/AI-DL
+- **Intel:** Engineered by mercwar, AI-DL is the ultimate zero-build JSON skeleton architect, recursive form hydrator, and chronological Git datalake. Forge nested schemas, crawl $ref dependency trees across /dl, and compile topologically ordered .ZIP context cartridges that let LLMs bootstrap and program themselves autonomously.
+
+### AVIS
+- **Link:** https://github.com/mercwar/AVIS
+- **Intel:** A structured, machine‑readable repository standard for AI systems. AVIS defines schemas, manifests, indexing rules, and artifact protocols that allow AI models to scan, interpret, and integrate codebases with zero ambiguity.
+
+### Avis-Station
+- **Link:** https://github.com/mercwar/Avis-Station
+- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
+
+### Comics
+- **Link:** https://github.com/mercwar/Comics
+- **Intel:** Enter the cosmic universe of Mercwar Comics! Guided by the AVIS Protocol, cryo-armored Robo-Knight, the Heavy Fire-Gem Warrior, and three Cybernetic Angels defend Cyborg Station and the Stargate from the Necro-Armada. Packed with retro-cybernetic action, digital vibrance, and deep-space battles, the Firegem War has only just begun.
+
+### LLM-Station
+- **Link:** https://github.com/mercwar/LLM-Station
+- **Intel:** LLM-Station is a fast, offline-ready directory and workbench for 422+ LLM UIs, desktop clients, runtimes, and AI agents. Featuring a translucent gunmetal-and-gold HUD, real-time search, popup launcher, and cookie-backed session memory to save favorites, notes, and workflow statuses with zero backend required.
+
 ### mercwar
 - **Link:** https://github.com/mercwar/mercwar
 - **Intel:** MERCWAR is the identity core and ceremonial command universe of your entire ecosystem. It defines the visual language, symbolic hierarchy, and system lineage used across:  RKU‑SHINE  Cyborg eV.2  FIRE‑GEM  AVIS / AVIS‑DATALAKE  Robo‑Knight Gallery & Inventory  The repo contains MERCWAR banners & ceremonial frames  with Identity manifests. Joe Tron!
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
 ### CYBORD
 - **Link:** https://github.com/mercwar/CYBORD
@@ -33,10 +53,6 @@ Generated: 2026-11-30 18:02:51 UTC
 ### dc2sql
 - **Link:** https://github.com/mercwar/dc2sql
 - **Intel:** dc2sql is a high-performance, headless 32-bit C-based database engine utilizing DAO 3.60 COM automation for exclusive Microsoft Jet 4.0 (.mdb) container provisioning. It features ring-buffer diagnostic telemetry, robust session routing, and automated table lifecycle management for low-level Win32 data operations.
-
-### Comics
-- **Link:** https://github.com/mercwar/Comics
-- **Intel:** Enter the cosmic universe of Mercwar Comics! Guided by the AVIS Protocol, cryo-armored Robo-Knight, the Heavy Fire-Gem Warrior, and three Cybernetic Angels defend Cyborg Station and the Stargate from the Necro-Armada. Packed with retro-cybernetic action, digital vibrance, and deep-space battles, the Firegem War has only just begun.
 
 ### CBORD
 - **Link:** https://github.com/mercwar/CBORD
@@ -221,8 +237,4 @@ Generated: 2026-11-30 18:02:51 UTC
 ### Genesis
 - **Link:** https://github.com/mercwar/Genesis
 - **Intel:** Genesis is a lightweight, native x64 Windows background service demo and installer. Built in C with zero bloat, it embeds a signed service DLL directly inside a standalone Win32 GUI setup executable featuring UAC elevation, live progress tracking, automated System32 deployment, Svchost registration, and Session 0 desktop notifications
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
