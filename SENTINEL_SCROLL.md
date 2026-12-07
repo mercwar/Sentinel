@@ -1,58 +1,34 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-05 08:12:37 UTC
-
-### JMC-ANDROID-APP-DEMO
-- **Link:** https://github.com/mercwar/JMC-ANDROID-APP-DEMO
-- **Intel:** This is an Pure Standard C Android HELLO app compiled to  APK . Phone Phreak Version UCRT64 GCC BASH WIN64 .  You need the SDK installed, It's all FREE! The Android App Demo is a native‑C Android application built using the NDK and a custom clang toolchain.
+Generated: 2026-12-07 08:48:41 UTC
 
 ### robo-knight-inventory
 - **Link:** https://github.com/mercwar/robo-knight-inventory
 - **Intel:** Collection of Robo‑Knight assets, versions, poses, and related materials. It serves as a general storage space for images, references, and any files connected to the Robo‑Knight lineup.  No hierarchy, no strict rules just a flexible repo where anything related to Robo‑Knight can live.
 
-### Sentinel
-- **Link:** https://github.com/mercwar/Sentinel
-- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
-
-### CYBORG-PROJECT-EXPLORER
-- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
-- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
-
-### Fire-Gem
-- **Link:** https://github.com/mercwar/Fire-Gem
-- **Intel:** FIREGEM is a high‑speed cyborg LLM shell for running GGUF models locally on Windows. A native FIREGEM.exe kernel‑style console, built for desktop power and instant offline AI. Fast, lightweight, and fully local your god‑tier Windows LLM environment. It does what you expect from LLM Studio in a small CVBGOD Open Source Shell. AI uses GGUF and LLMA.
-
-### CYHY-CMT
-- **Link:** https://github.com/mercwar/CYHY-CMT
-- **Intel:** CYHY‑CMT is the comment‑driven meta‑tool of the AVIS ecosystem — a pure‑C template engine and structural compiler assistant that transforms CYHY comment blocks into real source files, artifacts, and project scaffolding.
-
-### HAVOK
-- **Link:** https://github.com/mercwar/HAVOK
-- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
-
-### Cyborg
-- **Link:** https://github.com/mercwar/Cyborg
-- **Intel:** A pure‑C Win64 (UCRT64) execution engine implementing CYBORG eV.2 a structured, EVL‑driven command language for deterministic Windows message dispatch, semantic automation, and AI‑grade system control.
-
-### Robo-Knight-Gallery
-- **Link:** https://github.com/mercwar/Robo-Knight-Gallery
-- **Intel:** Robo‑Knight‑Gallery is the official visual repository for the Robo‑Knight universe. It stores versioned renders, ceremonial frames, RKU‑SHINE composites, and high‑resolution gallery assets used across the AVIS ecosystem.
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
+### AI
+- **Link:** https://github.com/mercwar/AI
+- **Intel:** Build large, multi-file apps in Gemini, ChatGPT, or Claude without hitting token limits or losing track of your code. Mercwar AVIS AI Studio turns any AI chat into a structured coding workspace—organizing your project into lightweight blueprints, generating ready-to-paste setup scripts, and letting you build files one by one with simple slash cmds.
 
 ### CYBORD
 - **Link:** https://github.com/mercwar/CYBORD
 - **Intel:** CYBORD is a portable, zero-install Windows x64 command-line runtime with an embedded PHP 8.5 engine. Decode Cyborg Hex Strings (CBOR payloads) and invoke native Win32 APIs (kernel32, user32, cybord.dll) via FFI directly from Command Prompt or batch scripts—requiring zero PATH edits, registry changes, or external PHP setups.
 
-### AI
-- **Link:** https://github.com/mercwar/AI
-- **Intel:** Build large, multi-file apps in Gemini, ChatGPT, or Claude without hitting token limits or losing track of your code. Mercwar AVIS AI Studio turns any AI chat into a structured coding workspace—organizing your project into lightweight blueprints, generating ready-to-paste setup scripts, and letting you build files one by one with simple slash cmds.
+### Sentinel
+- **Link:** https://github.com/mercwar/Sentinel
+- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
+
+### Cyborg
+- **Link:** https://github.com/mercwar/Cyborg
+- **Intel:** A pure‑C Win64 (UCRT64) execution engine implementing CYBORG eV.2 a structured, EVL‑driven command language for deterministic Windows message dispatch, semantic automation, and AI‑grade system control.
 
 ### AVIS-NEWS
 - **Link:** https://github.com/mercwar/AVIS-NEWS
 - **Intel:** Mercwar's Avis News: A top 10 custom search and RSS cyber-node tracking frontier LLMs, native OS internals, and tactical defense tech. Aggregating high-utility telemetry from algorithmic warfare to breakthrough codebases in one rapid dashboard. Deploy your intelligence stack today at: byethost3.com
+
+### Robo-Knight-Gallery
+- **Link:** https://github.com/mercwar/Robo-Knight-Gallery
+- **Intel:** Robo‑Knight‑Gallery is the official visual repository for the Robo‑Knight universe. It stores versioned renders, ceremonial frames, RKU‑SHINE composites, and high‑resolution gallery assets used across the AVIS ecosystem.
 
 ### AVIS-SEARCH
 - **Link:** https://github.com/mercwar/AVIS-SEARCH
@@ -142,10 +118,6 @@ Generated: 2026-12-05 08:12:37 UTC
 - **Link:** https://github.com/mercwar/JOE-TRON-LLMA
 - **Intel:** A step-by-step developer tutorial and low-level C runtime guide for building a sovereign, zero-dependency GGUF local AI inference engine from the bare metal up, featuring custom batching, memory-mapping, and token dispatch loops.
 
-### Stargate
-- **Link:** https://github.com/mercwar/Stargate
-- **Intel:** Welcome to the ultimate gateway. Stargate is a high-performance, immersive multi-world platform built for seamless digital exploration. Powered by advanced core engineering, it bridges distant tech ecosystems under absolute user control. Analyze data, explore fresh assets, and conquer new frontiers through a clean, telemetry-free interface.
-
 ### Mercwar-AI
 - **Link:** https://github.com/mercwar/Mercwar-AI
 - **Intel:** The Mercwar Ai Digital Signature and Windows 11 Installation Open source collection that gives the Developer the ability to Digitally sign their own software as well as install it on the target device.
@@ -154,9 +126,9 @@ Generated: 2026-12-05 08:12:37 UTC
 - **Link:** https://github.com/mercwar/Navigator
 - **Intel:** Navigator is the central onboarding hub for the Cyborg‑Live ecosystem. It teaches new users how to join and provides clear, step‑by‑step instructions for setup. Navigator is home to Cyborg‑Live EX/MD, serving as the starting point and workflow for connecting accounts, managing integrations, and publishing navigational files across the entire conste
 
-### AVIS-TRAY-MENU
-- **Link:** https://github.com/mercwar/AVIS-TRAY-MENU
-- **Intel:** Custom Tray menu loaded from user modified JSON file. AVIS Tray Menu is a lightweight Windows launcher that loads shortcuts from a JSON file into the system tray. It supports custom icons, submenus, and quick execution of apps or scripts. Designed with a Fire & Ice neon aesthetic, it offers fast, flexible access to tools.
+### Stargate
+- **Link:** https://github.com/mercwar/Stargate
+- **Intel:** Welcome to the ultimate gateway. Stargate is a high-performance, immersive multi-world platform built for seamless digital exploration. Powered by advanced core engineering, it bridges distant tech ecosystems under absolute user control. Analyze data, explore fresh assets, and conquer new frontiers through a clean, telemetry-free interface.
 
 ### Navigator-AI-Academy
 - **Link:** https://github.com/mercwar/Navigator-AI-Academy
@@ -166,6 +138,10 @@ Generated: 2026-12-05 08:12:37 UTC
 - **Link:** https://github.com/mercwar/Navigator-GitHub-Academy
 - **Intel:** The MercWar Navigator GitHub Academy is a fully interactive Markdown learning system that teaches GitHub fundamentals, workflows, automation, security, and publishing through 20 guided modules. It runs entirely inside your repo with seamless navigation, professional structure, and presentation.
 
+### AVIS-TRAY-MENU
+- **Link:** https://github.com/mercwar/AVIS-TRAY-MENU
+- **Intel:** Custom Tray menu loaded from user modified JSON file. AVIS Tray Menu is a lightweight Windows launcher that loads shortcuts from a JSON file into the system tray. It supports custom icons, submenus, and quick execution of apps or scripts. Designed with a Fire & Ice neon aesthetic, it offers fast, flexible access to tools.
+
 ### NAVIGATOR-LLM-ACADEMY
 - **Link:** https://github.com/mercwar/NAVIGATOR-LLM-ACADEMY
 - **Intel:** Joe Tron's LLM Tutorial .Navigator‑LLM‑Academy is a structured learning framework guiding users through progressive mastery of large language models. It embeds ethics, sustainability, and visionary leadership into AI practice, offering exercises, frameworks, and artifacts that prepare innovators to shape humanity’s shared future.
@@ -173,6 +149,70 @@ Generated: 2026-12-05 08:12:37 UTC
 ### DHTML-STUDIO
 - **Link:** https://github.com/mercwar/DHTML-STUDIO
 - **Intel:** DHTML Studio is a browser-based web development studio and instant publishing platform. Build multi-file HTML, CSS, and modular JavaScript projects with a live side-by-side preview, organize folders in an interactive file tree, export ready-to-host ZIP bundles, and share or explore live community web apps in one click.
+
+### bin
+- **Link:** https://github.com/mercwar/bin
+- **Intel:** No description available
+
+### LLM-Station
+- **Link:** https://github.com/mercwar/LLM-Station
+- **Intel:** LLM-Station is a fast, offline-ready directory and workbench for 422+ LLM UIs, desktop clients, runtimes, and AI agents. Featuring a translucent gunmetal-and-gold HUD, real-time search, popup launcher, and cookie-backed session memory to save favorites, notes, and workflow statuses with zero backend required.
+
+### mercwar
+- **Link:** https://github.com/mercwar/mercwar
+- **Intel:** MERCWAR is the identity core and ceremonial command universe of your entire ecosystem. It defines the visual language, symbolic hierarchy, and system lineage used across:  RKU‑SHINE  Cyborg eV.2  FIRE‑GEM  AVIS / AVIS‑DATALAKE  Robo‑Knight Gallery & Inventory  The repo contains MERCWAR banners & ceremonial frames  with Identity manifests. Joe Tron!
+
+### AVIS-LOGIC-CORE
+- **Link:** https://github.com/mercwar/AVIS-LOGIC-CORE
+- **Intel:** Self-referential cognitive bootstrap repository and AI-ingestible 8-bit BIOS. Deploys optimized, zero-RAM C stream engines, variable-width bitmask routers, and 16-vector functional matrices. Structured explicitly for automated system tracing, schema synchronization, and machine-readable data parsing pipelines.
+
+### AVIS-DROP
+- **Link:** https://github.com/mercwar/AVIS-DROP
+- **Intel:** A Dropper side app used to quickly drop system files into web page upload droppers and other compatable file droppers. Eaisily Keep it ontop on let it hide, quickly select your upload files and drag them into the web page . This applicaiton helps the user to avoid using many big explorer windows with a simple small device.
+
+### AVIS-DL
+- **Link:** https://github.com/mercwar/AVIS-DL
+- **Intel:** AVIS-DL is AJAX enabled  hosted storage for the AVIS-DATALAKE.  It stores data uploads separating records and artifacts  from other  repositories.  Records and Artifacts are kept live in github pages. Public, and accessible and published instantly !
+
+### AVIS-DATALAKE-ENGINE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE-ENGINE
+- **Intel:** Maximize your reach with the free AVIS Datalake Engine, instantly connecting your architecture to a decentralized file base. Enjoy complete architectural freedom to route your most impressive system uplinks directly into the core data streams. Scale performance effortlessly with instant indexing, cross-platform file routing, and real-time AVIS !.
+
+### AVIS-ALERT-FVS
+- **Link:** https://github.com/mercwar/AVIS-ALERT-FVS
+- **Intel:** AVIS Alert / FVS Message Box is a JavaScript UI utility module that implements AVIS‑style alert frames and FVS message‑box behavior for web applications.  It provides:  AVIS‑style ALERT() wrapper  FVS‑style message box with title, level, and buttons  Structured header formatting (TITLE : LEVEL)  Console + UI dual‑output mode Callback‑driven for AI.
+
+### AVIS-AI-INI-DIR-MK-SCAN
+- **Link:** https://github.com/mercwar/AVIS-AI-INI-DIR-MK-SCAN
+- **Intel:** The AVIS Project Scanner is the original scanning engine of the AVIS ecosystem a pure‑batch Win64 tool that recursively analyzes repositories, detects AVIS artifacts, and produces structured index‑only output for AI systems.
+
+### AVIS
+- **Link:** https://github.com/mercwar/AVIS
+- **Intel:** A structured, machine‑readable repository standard for AI systems. AVIS defines schemas, manifests, indexing rules, and artifact protocols that allow AI models to scan, interpret, and integrate codebases with zero ambiguity.
+
+### Station
+- **Link:** https://github.com/mercwar/Station
+- **Intel:** Cyborg Station unifies MercWar projects into a transparent black‑glass portal. Sections like Hubs, Gates, Users, Data, and Applications display links as glowing long cards. Users access portals, dashboards, and GitHub engines with clarity and cohesion, creating a secure professional command hub.
+
+### Robo-Knight-Player
+- **Link:** https://github.com/mercwar/Robo-Knight-Player
+- **Intel:** Robo‑Knight Player is the official viewer and execution shell for the Robo‑Knight universe. It provides a clean, deterministic interface for displaying Robo‑Knight assets, animations, demos, and AVIS‑structured content.
+
+### AI-DL
+- **Link:** https://github.com/mercwar/AI-DL
+- **Intel:** Engineered by mercwar, AI-DL is the ultimate zero-build JSON skeleton architect, recursive form hydrator, and chronological Git datalake. Forge nested schemas, crawl $ref dependency trees across /dl, and compile topologically ordered .ZIP context cartridges that let LLMs bootstrap and program themselves autonomously.
+
+### Robo-Knight-Demos
+- **Link:** https://github.com/mercwar/Robo-Knight-Demos
+- **Intel:** ai Robo-Knight-Demos : Browse Artwork & DX Demos
+
+### Quasar
+- **Link:** https://github.com/mercwar/Quasar
+- **Intel:** An advanced Stargate protocol  indexing manifest designed to link distributed data nodes chronologically. It organizes collection targets into a unified registry of local .cyborg coordinate files, powering the DHTML star system visualization engine and anchoring terminal routing pipelines on GitHub Pages.
+
+### Powershell
+- **Link:** https://github.com/mercwar/Powershell
+- **Intel:** Windows 11 Powershell and script collection by CVBGODl 
 
 ### Navigator-MSVC-Academy
 - **Link:** https://github.com/mercwar/Navigator-MSVC-Academy
@@ -182,67 +222,27 @@ Generated: 2026-12-05 08:12:37 UTC
 - **Link:** https://github.com/mercwar/Nebula
 - **Intel:** A Nebula base, for stargates and quasars 
 
-### Powershell
-- **Link:** https://github.com/mercwar/Powershell
-- **Intel:** Windows 11 Powershell and script collection by CVBGODl 
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
-### Quasar
-- **Link:** https://github.com/mercwar/Quasar
-- **Intel:** An advanced Stargate protocol  indexing manifest designed to link distributed data nodes chronologically. It organizes collection targets into a unified registry of local .cyborg coordinate files, powering the DHTML star system visualization engine and anchoring terminal routing pipelines on GitHub Pages.
+### JMC-ANDROID-APP-DEMO
+- **Link:** https://github.com/mercwar/JMC-ANDROID-APP-DEMO
+- **Intel:** This is an Pure Standard C Android HELLO app compiled to  APK . Phone Phreak Version UCRT64 GCC BASH WIN64 .  You need the SDK installed, It's all FREE! The Android App Demo is a native‑C Android application built using the NDK and a custom clang toolchain.
 
-### Robo-Knight-Demos
-- **Link:** https://github.com/mercwar/Robo-Knight-Demos
-- **Intel:** ai Robo-Knight-Demos : Browse Artwork & DX Demos
+### CYBORG-PROJECT-EXPLORER
+- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
+- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
 
-### Robo-Knight-Player
-- **Link:** https://github.com/mercwar/Robo-Knight-Player
-- **Intel:** Robo‑Knight Player is the official viewer and execution shell for the Robo‑Knight universe. It provides a clean, deterministic interface for displaying Robo‑Knight assets, animations, demos, and AVIS‑structured content.
+### Fire-Gem
+- **Link:** https://github.com/mercwar/Fire-Gem
+- **Intel:** FIREGEM is a high‑speed cyborg LLM shell for running GGUF models locally on Windows. A native FIREGEM.exe kernel‑style console, built for desktop power and instant offline AI. Fast, lightweight, and fully local your god‑tier Windows LLM environment. It does what you expect from LLM Studio in a small CVBGOD Open Source Shell. AI uses GGUF and LLMA.
 
-### Station
-- **Link:** https://github.com/mercwar/Station
-- **Intel:** Cyborg Station unifies MercWar projects into a transparent black‑glass portal. Sections like Hubs, Gates, Users, Data, and Applications display links as glowing long cards. Users access portals, dashboards, and GitHub engines with clarity and cohesion, creating a secure professional command hub.
+### CYHY-CMT
+- **Link:** https://github.com/mercwar/CYHY-CMT
+- **Intel:** CYHY‑CMT is the comment‑driven meta‑tool of the AVIS ecosystem — a pure‑C template engine and structural compiler assistant that transforms CYHY comment blocks into real source files, artifacts, and project scaffolding.
 
-### AI-DL
-- **Link:** https://github.com/mercwar/AI-DL
-- **Intel:** Engineered by mercwar, AI-DL is the ultimate zero-build JSON skeleton architect, recursive form hydrator, and chronological Git datalake. Forge nested schemas, crawl $ref dependency trees across /dl, and compile topologically ordered .ZIP context cartridges that let LLMs bootstrap and program themselves autonomously.
-
-### AVIS
-- **Link:** https://github.com/mercwar/AVIS
-- **Intel:** A structured, machine‑readable repository standard for AI systems. AVIS defines schemas, manifests, indexing rules, and artifact protocols that allow AI models to scan, interpret, and integrate codebases with zero ambiguity.
-
-### AVIS-AI-INI-DIR-MK-SCAN
-- **Link:** https://github.com/mercwar/AVIS-AI-INI-DIR-MK-SCAN
-- **Intel:** The AVIS Project Scanner is the original scanning engine of the AVIS ecosystem a pure‑batch Win64 tool that recursively analyzes repositories, detects AVIS artifacts, and produces structured index‑only output for AI systems.
-
-### AVIS-ALERT-FVS
-- **Link:** https://github.com/mercwar/AVIS-ALERT-FVS
-- **Intel:** AVIS Alert / FVS Message Box is a JavaScript UI utility module that implements AVIS‑style alert frames and FVS message‑box behavior for web applications.  It provides:  AVIS‑style ALERT() wrapper  FVS‑style message box with title, level, and buttons  Structured header formatting (TITLE : LEVEL)  Console + UI dual‑output mode Callback‑driven for AI.
-
-### AVIS-DATALAKE-ENGINE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE-ENGINE
-- **Intel:** Maximize your reach with the free AVIS Datalake Engine, instantly connecting your architecture to a decentralized file base. Enjoy complete architectural freedom to route your most impressive system uplinks directly into the core data streams. Scale performance effortlessly with instant indexing, cross-platform file routing, and real-time AVIS !.
-
-### AVIS-DL
-- **Link:** https://github.com/mercwar/AVIS-DL
-- **Intel:** AVIS-DL is AJAX enabled  hosted storage for the AVIS-DATALAKE.  It stores data uploads separating records and artifacts  from other  repositories.  Records and Artifacts are kept live in github pages. Public, and accessible and published instantly !
-
-### AVIS-DROP
-- **Link:** https://github.com/mercwar/AVIS-DROP
-- **Intel:** A Dropper side app used to quickly drop system files into web page upload droppers and other compatable file droppers. Eaisily Keep it ontop on let it hide, quickly select your upload files and drag them into the web page . This applicaiton helps the user to avoid using many big explorer windows with a simple small device.
-
-### AVIS-LOGIC-CORE
-- **Link:** https://github.com/mercwar/AVIS-LOGIC-CORE
-- **Intel:** Self-referential cognitive bootstrap repository and AI-ingestible 8-bit BIOS. Deploys optimized, zero-RAM C stream engines, variable-width bitmask routers, and 16-vector functional matrices. Structured explicitly for automated system tracing, schema synchronization, and machine-readable data parsing pipelines.
-
-### mercwar
-- **Link:** https://github.com/mercwar/mercwar
-- **Intel:** MERCWAR is the identity core and ceremonial command universe of your entire ecosystem. It defines the visual language, symbolic hierarchy, and system lineage used across:  RKU‑SHINE  Cyborg eV.2  FIRE‑GEM  AVIS / AVIS‑DATALAKE  Robo‑Knight Gallery & Inventory  The repo contains MERCWAR banners & ceremonial frames  with Identity manifests. Joe Tron!
-
-### LLM-Station
-- **Link:** https://github.com/mercwar/LLM-Station
-- **Intel:** LLM-Station is a fast, offline-ready directory and workbench for 422+ LLM UIs, desktop clients, runtimes, and AI agents. Featuring a translucent gunmetal-and-gold HUD, real-time search, popup launcher, and cookie-backed session memory to save favorites, notes, and workflow statuses with zero backend required.
-
-### bin
-- **Link:** https://github.com/mercwar/bin
-- **Intel:** No description available
+### HAVOK
+- **Link:** https://github.com/mercwar/HAVOK
+- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
 
