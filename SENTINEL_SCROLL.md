@@ -1,18 +1,10 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-07 08:48:41 UTC
+Generated: 2026-12-08 11:06:52 UTC
 
 ### robo-knight-inventory
 - **Link:** https://github.com/mercwar/robo-knight-inventory
 - **Intel:** Collection of Robo‑Knight assets, versions, poses, and related materials. It serves as a general storage space for images, references, and any files connected to the Robo‑Knight lineup.  No hierarchy, no strict rules just a flexible repo where anything related to Robo‑Knight can live.
-
-### AI
-- **Link:** https://github.com/mercwar/AI
-- **Intel:** Build large, multi-file apps in Gemini, ChatGPT, or Claude without hitting token limits or losing track of your code. Mercwar AVIS AI Studio turns any AI chat into a structured coding workspace—organizing your project into lightweight blueprints, generating ready-to-paste setup scripts, and letting you build files one by one with simple slash cmds.
-
-### CYBORD
-- **Link:** https://github.com/mercwar/CYBORD
-- **Intel:** CYBORD is a portable, zero-install Windows x64 command-line runtime with an embedded PHP 8.5 engine. Decode Cyborg Hex Strings (CBOR payloads) and invoke native Win32 APIs (kernel32, user32, cybord.dll) via FFI directly from Command Prompt or batch scripts—requiring zero PATH edits, registry changes, or external PHP setups.
 
 ### Sentinel
 - **Link:** https://github.com/mercwar/Sentinel
@@ -21,6 +13,38 @@ Generated: 2026-12-07 08:48:41 UTC
 ### Cyborg
 - **Link:** https://github.com/mercwar/Cyborg
 - **Intel:** A pure‑C Win64 (UCRT64) execution engine implementing CYBORG eV.2 a structured, EVL‑driven command language for deterministic Windows message dispatch, semantic automation, and AI‑grade system control.
+
+### JMC-ANDROID-APP-DEMO
+- **Link:** https://github.com/mercwar/JMC-ANDROID-APP-DEMO
+- **Intel:** This is an Pure Standard C Android HELLO app compiled to  APK . Phone Phreak Version UCRT64 GCC BASH WIN64 .  You need the SDK installed, It's all FREE! The Android App Demo is a native‑C Android application built using the NDK and a custom clang toolchain.
+
+### CYBORG-PROJECT-EXPLORER
+- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
+- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
+
+### Fire-Gem
+- **Link:** https://github.com/mercwar/Fire-Gem
+- **Intel:** FIREGEM is a high‑speed cyborg LLM shell for running GGUF models locally on Windows. A native FIREGEM.exe kernel‑style console, built for desktop power and instant offline AI. Fast, lightweight, and fully local your god‑tier Windows LLM environment. It does what you expect from LLM Studio in a small CVBGOD Open Source Shell. AI uses GGUF and LLMA.
+
+### CYHY-CMT
+- **Link:** https://github.com/mercwar/CYHY-CMT
+- **Intel:** CYHY‑CMT is the comment‑driven meta‑tool of the AVIS ecosystem — a pure‑C template engine and structural compiler assistant that transforms CYHY comment blocks into real source files, artifacts, and project scaffolding.
+
+### HAVOK
+- **Link:** https://github.com/mercwar/HAVOK
+- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
+
+### AI
+- **Link:** https://github.com/mercwar/AI
+- **Intel:** Build large, multi-file apps in Gemini, ChatGPT, or Claude without hitting token limits or losing track of your code. Mercwar AVIS AI Studio turns any AI chat into a structured coding workspace—organizing your project into lightweight blueprints, generating ready-to-paste setup scripts, and letting you build files one by one with simple slash cmds.
+
+### CYBORD
+- **Link:** https://github.com/mercwar/CYBORD
+- **Intel:** CYBORD is a portable, zero-install Windows x64 command-line runtime with an embedded PHP 8.5 engine. Decode Cyborg Hex Strings (CBOR payloads) and invoke native Win32 APIs (kernel32, user32, cybord.dll) via FFI directly from Command Prompt or batch scripts—requiring zero PATH edits, registry changes, or external PHP setups.
 
 ### AVIS-NEWS
 - **Link:** https://github.com/mercwar/AVIS-NEWS
@@ -221,28 +245,4 @@ Generated: 2026-12-07 08:48:41 UTC
 ### Nebula
 - **Link:** https://github.com/mercwar/Nebula
 - **Intel:** A Nebula base, for stargates and quasars 
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
-
-### JMC-ANDROID-APP-DEMO
-- **Link:** https://github.com/mercwar/JMC-ANDROID-APP-DEMO
-- **Intel:** This is an Pure Standard C Android HELLO app compiled to  APK . Phone Phreak Version UCRT64 GCC BASH WIN64 .  You need the SDK installed, It's all FREE! The Android App Demo is a native‑C Android application built using the NDK and a custom clang toolchain.
-
-### CYBORG-PROJECT-EXPLORER
-- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
-- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
-
-### Fire-Gem
-- **Link:** https://github.com/mercwar/Fire-Gem
-- **Intel:** FIREGEM is a high‑speed cyborg LLM shell for running GGUF models locally on Windows. A native FIREGEM.exe kernel‑style console, built for desktop power and instant offline AI. Fast, lightweight, and fully local your god‑tier Windows LLM environment. It does what you expect from LLM Studio in a small CVBGOD Open Source Shell. AI uses GGUF and LLMA.
-
-### CYHY-CMT
-- **Link:** https://github.com/mercwar/CYHY-CMT
-- **Intel:** CYHY‑CMT is the comment‑driven meta‑tool of the AVIS ecosystem — a pure‑C template engine and structural compiler assistant that transforms CYHY comment blocks into real source files, artifacts, and project scaffolding.
-
-### HAVOK
-- **Link:** https://github.com/mercwar/HAVOK
-- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
 
