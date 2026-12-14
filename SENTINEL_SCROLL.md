@@ -1,6 +1,6 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-13 13:47:25 UTC
+Generated: 2026-12-14 14:41:24 UTC
 
 ### Fire-Gem
 - **Link:** https://github.com/mercwar/Fire-Gem
@@ -10,13 +10,29 @@ Generated: 2026-12-13 13:47:25 UTC
 - **Link:** https://github.com/mercwar/Sentinel
 - **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
 
-### Constellation
-- **Link:** https://github.com/mercwar/Constellation
-- **Intel:** Constellation Gateway has free registration for git up-links .DHTML  framework for navigation. Constellation links modular nodes into a fault‑tolerant, event‑driven cluster for traffic SEO throughput and visibilty. A sidebar on any pc and built for bots, automation. Reach out and register you git.  Visitors will see your git name. It navigates git!
+### AVIS
+- **Link:** https://github.com/mercwar/AVIS
+- **Intel:** A structured, machine‑readable repository standard for AI systems. AVIS defines schemas, manifests, indexing rules, and artifact protocols that allow AI models to scan, interpret, and integrate codebases with zero ambiguity.
+
+### HAVOK
+- **Link:** https://github.com/mercwar/HAVOK
+- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
 
 ### robo-knight-inventory
 - **Link:** https://github.com/mercwar/robo-knight-inventory
 - **Intel:** Collection of Robo‑Knight assets, versions, poses, and related materials. It serves as a general storage space for images, references, and any files connected to the Robo‑Knight lineup.  No hierarchy, no strict rules just a flexible repo where anything related to Robo‑Knight can live.
+
+### Avis-Station
+- **Link:** https://github.com/mercwar/Avis-Station
+- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
+
+### Constellation
+- **Link:** https://github.com/mercwar/Constellation
+- **Intel:** Constellation Gateway has free registration for git up-links .DHTML  framework for navigation. Constellation links modular nodes into a fault‑tolerant, event‑driven cluster for traffic SEO throughput and visibilty. A sidebar on any pc and built for bots, automation. Reach out and register you git.  Visitors will see your git name. It navigates git!
 
 ### CYBORG-PROJECT-EXPLORER
 - **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
@@ -202,10 +218,6 @@ Generated: 2026-12-13 13:47:25 UTC
 - **Link:** https://github.com/mercwar/Station
 - **Intel:** Cyborg Station unifies MercWar projects into a transparent black‑glass portal. Sections like Hubs, Gates, Users, Data, and Applications display links as glowing long cards. Users access portals, dashboards, and GitHub engines with clarity and cohesion, creating a secure professional command hub.
 
-### AVIS
-- **Link:** https://github.com/mercwar/AVIS
-- **Intel:** A structured, machine‑readable repository standard for AI systems. AVIS defines schemas, manifests, indexing rules, and artifact protocols that allow AI models to scan, interpret, and integrate codebases with zero ambiguity.
-
 ### Robo-Knight-Demos
 - **Link:** https://github.com/mercwar/Robo-Knight-Demos
 - **Intel:** ai Robo-Knight-Demos : Browse Artwork & DX Demos
@@ -233,16 +245,4 @@ Generated: 2026-12-13 13:47:25 UTC
 ### Comics
 - **Link:** https://github.com/mercwar/Comics
 - **Intel:** Enter the cosmic universe of Mercwar Comics! Guided by the AVIS Protocol, cryo-armored Robo-Knight, the Heavy Fire-Gem Warrior, and three Cybernetic Angels defend Cyborg Station and the Stargate from the Necro-Armada. Packed with retro-cybernetic action, digital vibrance, and deep-space battles, the Firegem War has only just begun.
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
-
-### HAVOK
-- **Link:** https://github.com/mercwar/HAVOK
-- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
-
-### Avis-Station
-- **Link:** https://github.com/mercwar/Avis-Station
-- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
 
