@@ -1,6 +1,14 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-15 19:49:15 UTC
+Generated: 2026-12-16 11:51:45 UTC
+
+### CYBORG-PROJECT-EXPLORER
+- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
+- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
+
+### Constellation
+- **Link:** https://github.com/mercwar/Constellation
+- **Intel:** Constellation Gateway has free registration for git up-links .DHTML  framework for navigation. Constellation links modular nodes into a fault‑tolerant, event‑driven cluster for traffic SEO throughput and visibilty. A sidebar on any pc and built for bots, automation. Reach out and register you git.  Visitors will see your git name. It navigates git!
 
 ### Fire-Gem
 - **Link:** https://github.com/mercwar/Fire-Gem
@@ -10,17 +18,25 @@ Generated: 2026-12-15 19:49:15 UTC
 - **Link:** https://github.com/mercwar/Sentinel
 - **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
 
-### Constellation
-- **Link:** https://github.com/mercwar/Constellation
-- **Intel:** Constellation Gateway has free registration for git up-links .DHTML  framework for navigation. Constellation links modular nodes into a fault‑tolerant, event‑driven cluster for traffic SEO throughput and visibilty. A sidebar on any pc and built for bots, automation. Reach out and register you git.  Visitors will see your git name. It navigates git!
-
 ### robo-knight-inventory
 - **Link:** https://github.com/mercwar/robo-knight-inventory
 - **Intel:** Collection of Robo‑Knight assets, versions, poses, and related materials. It serves as a general storage space for images, references, and any files connected to the Robo‑Knight lineup.  No hierarchy, no strict rules just a flexible repo where anything related to Robo‑Knight can live.
 
-### CYBORG-PROJECT-EXPLORER
-- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
-- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
+### Robo-Knight-Gallery
+- **Link:** https://github.com/mercwar/Robo-Knight-Gallery
+- **Intel:** Robo‑Knight‑Gallery is the official visual repository for the Robo‑Knight universe. It stores versioned renders, ceremonial frames, RKU‑SHINE composites, and high‑resolution gallery assets used across the AVIS ecosystem.
+
+### HAVOK
+- **Link:** https://github.com/mercwar/HAVOK
+- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
+
+### Avis-Station
+- **Link:** https://github.com/mercwar/Avis-Station
+- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
 ### CYHY-CMT
 - **Link:** https://github.com/mercwar/CYHY-CMT
@@ -49,10 +65,6 @@ Generated: 2026-12-15 19:49:15 UTC
 ### AVIS-NEWS
 - **Link:** https://github.com/mercwar/AVIS-NEWS
 - **Intel:** Mercwar's Avis News: A top 10 custom search and RSS cyber-node tracking frontier LLMs, native OS internals, and tactical defense tech. Aggregating high-utility telemetry from algorithmic warfare to breakthrough codebases in one rapid dashboard. Deploy your intelligence stack today at: byethost3.com
-
-### Robo-Knight-Gallery
-- **Link:** https://github.com/mercwar/Robo-Knight-Gallery
-- **Intel:** Robo‑Knight‑Gallery is the official visual repository for the Robo‑Knight universe. It stores versioned renders, ceremonial frames, RKU‑SHINE composites, and high‑resolution gallery assets used across the AVIS ecosystem.
 
 ### AVIS-SEARCH
 - **Link:** https://github.com/mercwar/AVIS-SEARCH
@@ -237,16 +249,4 @@ Generated: 2026-12-15 19:49:15 UTC
 ### mercwar
 - **Link:** https://github.com/mercwar/mercwar
 - **Intel:** MERCWAR is the identity core and ceremonial command universe of your entire ecosystem. It defines the visual language, symbolic hierarchy, and system lineage used across:  RKU‑SHINE  Cyborg eV.2  FIRE‑GEM  AVIS / AVIS‑DATALAKE  Robo‑Knight Gallery & Inventory  The repo contains MERCWAR banners & ceremonial frames  with Identity manifests. Joe Tron!
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
-
-### HAVOK
-- **Link:** https://github.com/mercwar/HAVOK
-- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
-
-### Avis-Station
-- **Link:** https://github.com/mercwar/Avis-Station
-- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
 
