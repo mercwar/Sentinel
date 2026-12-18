@@ -1,18 +1,38 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-17 06:23:03 UTC
+Generated: 2026-12-18 05:43:57 UTC
 
 ### CYBORG-PROJECT-EXPLORER
 - **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
 - **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
 
-### Fire-Gem
-- **Link:** https://github.com/mercwar/Fire-Gem
-- **Intel:** FIREGEM is a high‑speed cyborg LLM shell for running GGUF models locally on Windows. A native FIREGEM.exe kernel‑style console, built for desktop power and instant offline AI. Fast, lightweight, and fully local your god‑tier Windows LLM environment. It does what you expect from LLM Studio in a small CVBGOD Open Source Shell. AI uses GGUF and LLMA.
+### robo-knight-inventory
+- **Link:** https://github.com/mercwar/robo-knight-inventory
+- **Intel:** Collection of Robo‑Knight assets, versions, poses, and related materials. It serves as a general storage space for images, references, and any files connected to the Robo‑Knight lineup.  No hierarchy, no strict rules just a flexible repo where anything related to Robo‑Knight can live.
 
 ### Sentinel
 - **Link:** https://github.com/mercwar/Sentinel
 - **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
+
+### HAVOK
+- **Link:** https://github.com/mercwar/HAVOK
+- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
+
+### Avis-Station
+- **Link:** https://github.com/mercwar/Avis-Station
+- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
+
+### CVBPHP
+- **Link:** https://github.com/mercwar/CVBPHP
+- **Intel:** CVBPHP is a seamless Windows RAD IDE GUI Language written in C and PHP. A lot like Visual Basic 6. Natively runs on kernel, VC++ KB, PHP. It's a runtime host shell for Java, Python, Rust, Ruby, VB, .NET, C# and C++. Fully customizable and it enables clicking of .avis files. Execution modding is built into the device for Win32, ASM, GDI and DirectX.
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
+
+### Fire-Gem
+- **Link:** https://github.com/mercwar/Fire-Gem
+- **Intel:** FIREGEM is a high‑speed cyborg LLM shell for running GGUF models locally on Windows. A native FIREGEM.exe kernel‑style console, built for desktop power and instant offline AI. Fast, lightweight, and fully local your god‑tier Windows LLM environment. It does what you expect from LLM Studio in a small CVBGOD Open Source Shell. AI uses GGUF and LLMA.
 
 ### AI
 - **Link:** https://github.com/mercwar/AI
@@ -229,24 +249,4 @@ Generated: 2026-12-17 06:23:03 UTC
 ### mercwar
 - **Link:** https://github.com/mercwar/mercwar
 - **Intel:** MERCWAR is the identity core and ceremonial command universe of your entire ecosystem. It defines the visual language, symbolic hierarchy, and system lineage used across:  RKU‑SHINE  Cyborg eV.2  FIRE‑GEM  AVIS / AVIS‑DATALAKE  Robo‑Knight Gallery & Inventory  The repo contains MERCWAR banners & ceremonial frames  with Identity manifests. Joe Tron!
-
-### CVBPHP
-- **Link:** https://github.com/mercwar/CVBPHP
-- **Intel:** CVBPHP is a seamless Windows RAD IDE GUI Language written in C and PHP. A lot like Visual Basic 6. Natively runs on kernel, VC++ KB, PHP. It's a runtime host shell for Java, Python, Rust, Ruby, VB, .NET, C# and C++. Fully customizable and it enables clicking of .avis files. Execution modding is built into the device for Win32, ASM, GDI and DirectX.
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
-
-### robo-knight-inventory
-- **Link:** https://github.com/mercwar/robo-knight-inventory
-- **Intel:** Collection of Robo‑Knight assets, versions, poses, and related materials. It serves as a general storage space for images, references, and any files connected to the Robo‑Knight lineup.  No hierarchy, no strict rules just a flexible repo where anything related to Robo‑Knight can live.
-
-### HAVOK
-- **Link:** https://github.com/mercwar/HAVOK
-- **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
-
-### Avis-Station
-- **Link:** https://github.com/mercwar/Avis-Station
-- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
 
