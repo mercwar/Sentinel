@@ -1,14 +1,22 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-21 06:04:33 UTC
+Generated: 2026-12-22 06:54:44 UTC
+
+### CYBORG-PROJECT-EXPLORER
+- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
+- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
 
 ### NEXUS
 - **Link:** https://github.com/mercwar/NEXUS
 - **Intel:** NEXUS is the next‑generation SDK that unifies compilation, execution, packaging, schema enforcement, and AI‑driven interpretation for the AVIS ecosystem. Version 3 establishes the law‑driven root: NEXUS.ROOT.V3, NEXUS.VERSION.FILE, NEXUS.MANIFEST, and NEXUS.INIT .
 
-### CYBORG-PROJECT-EXPLORER
-- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
-- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
+### Sentinel
+- **Link:** https://github.com/mercwar/Sentinel
+- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
 ### AI
 - **Link:** https://github.com/mercwar/AI
@@ -25,10 +33,6 @@ Generated: 2026-12-21 06:04:33 UTC
 ### Cyborg
 - **Link:** https://github.com/mercwar/Cyborg
 - **Intel:** A pure‑C Win64 (UCRT64) execution engine implementing CYBORG eV.2 a structured, EVL‑driven command language for deterministic Windows message dispatch, semantic automation, and AI‑grade system control.
-
-### Sentinel
-- **Link:** https://github.com/mercwar/Sentinel
-- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
 
 ### Fire-Gem
 - **Link:** https://github.com/mercwar/Fire-Gem
@@ -245,8 +249,4 @@ Generated: 2026-12-21 06:04:33 UTC
 ### CVBPHP
 - **Link:** https://github.com/mercwar/CVBPHP
 - **Intel:** CVBPHP is a seamless Windows RAD IDE GUI Language written in C and PHP. A lot like Visual Basic 6. Natively runs on kernel, VC++ KB, PHP. It's a runtime host shell for Java, Python, Rust, Ruby, VB, .NET, C# and C++. Fully customizable and it enables clicking of .avis files. Execution modding is built into the device for Win32, ASM, GDI and DirectX.
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
