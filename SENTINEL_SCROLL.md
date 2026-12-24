@@ -1,34 +1,38 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-23 06:27:32 UTC
-
-### Avis-Station
-- **Link:** https://github.com/mercwar/Avis-Station
-- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
+Generated: 2026-12-24 06:31:56 UTC
 
 ### AI
 - **Link:** https://github.com/mercwar/AI
 - **Intel:** Build large, multi-file apps in Gemini, ChatGPT, or Claude without hitting token limits or losing track of your code. Mercwar AVIS AI Studio turns any AI chat into a structured coding workspace—organizing your project into lightweight blueprints, generating ready-to-paste setup scripts, and letting you build files one by one with simple slash cmds.
 
-### CYBORG-PROJECT-EXPLORER
-- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
-- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
-
-### Sentinel
-- **Link:** https://github.com/mercwar/Sentinel
-- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
-
-### Cyborg
-- **Link:** https://github.com/mercwar/Cyborg
-- **Intel:** A pure‑C Win64 (UCRT64) execution engine implementing CYBORG eV.2 a structured, EVL‑driven command language for deterministic Windows message dispatch, semantic automation, and AI‑grade system control.
+### Avis-Station
+- **Link:** https://github.com/mercwar/Avis-Station
+- **Intel:** Avis-Station is a real-time Mercwar visitor hub to meet, share links, and trade assets. Features live visitor presence, filtered trading posts with threaded response chains, and draggable Avis Signal whisper windows with dynamic DHTML vector beams. Built in pure HTML, CSS, and JavaScript with multi-tab BroadcastChannel and HTTP JSON sync.
 
 ### NEXUS
 - **Link:** https://github.com/mercwar/NEXUS
 - **Intel:** NEXUS is the next‑generation SDK that unifies compilation, execution, packaging, schema enforcement, and AI‑driven interpretation for the AVIS ecosystem. Version 3 establishes the law‑driven root: NEXUS.ROOT.V3, NEXUS.VERSION.FILE, NEXUS.MANIFEST, and NEXUS.INIT .
 
+### Sentinel
+- **Link:** https://github.com/mercwar/Sentinel
+- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
+
 ### HAVOK
 - **Link:** https://github.com/mercwar/HAVOK
 - **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
+
+### CYBORG-PROJECT-EXPLORER
+- **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
+- **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
+
+### Cyborg
+- **Link:** https://github.com/mercwar/Cyborg
+- **Intel:** A pure‑C Win64 (UCRT64) execution engine implementing CYBORG eV.2 a structured, EVL‑driven command language for deterministic Windows message dispatch, semantic automation, and AI‑grade system control.
 
 ### robo-knight-inventory
 - **Link:** https://github.com/mercwar/robo-knight-inventory
@@ -245,8 +249,4 @@ Generated: 2026-12-23 06:27:32 UTC
 ### AI-DL
 - **Link:** https://github.com/mercwar/AI-DL
 - **Intel:** Engineered by mercwar, AI-DL is the ultimate zero-build JSON skeleton architect, recursive form hydrator, and chronological Git datalake. Forge nested schemas, crawl $ref dependency trees across /dl, and compile topologically ordered .ZIP context cartridges that let LLMs bootstrap and program themselves autonomously.
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
