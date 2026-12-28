@@ -1,10 +1,26 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-27 06:20:08 UTC
+Generated: 2026-12-28 07:10:08 UTC
+
+### Constellation
+- **Link:** https://github.com/mercwar/Constellation
+- **Intel:** Constellation Gateway has free registration for git up-links .DHTML  framework for navigation. Constellation links modular nodes into a fault‑tolerant, event‑driven cluster for traffic SEO throughput and visibilty. A sidebar on any pc and built for bots, automation. Reach out and register you git.  Visitors will see your git name. It navigates git!
 
 ### HAVOK
 - **Link:** https://github.com/mercwar/HAVOK
 - **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
+
+### NEXUS
+- **Link:** https://github.com/mercwar/NEXUS
+- **Intel:** NEXUS is the next‑generation SDK that unifies compilation, execution, packaging, schema enforcement, and AI‑driven interpretation for the AVIS ecosystem. Version 3 establishes the law‑driven root: NEXUS.ROOT.V3, NEXUS.VERSION.FILE, NEXUS.MANIFEST, and NEXUS.INIT .
+
+### Sentinel
+- **Link:** https://github.com/mercwar/Sentinel
+- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
 ### CYBORG-PROJECT-EXPLORER
 - **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
@@ -13,10 +29,6 @@ Generated: 2026-12-27 06:20:08 UTC
 ### Dark-Com-2
 - **Link:** https://github.com/mercwar/Dark-Com-2
 - **Intel:** An Edge WebView2 Architecture Browser in a single‑file C/C++ demo using Win32Api and 64-bit WebView2 libs. It creates a native window, renders web content directly, and uses native windows runtime. for a 1 click exe file. It's a Full working prototyping for spawning the windows  browser into your own custom window.
-
-### NEXUS
-- **Link:** https://github.com/mercwar/NEXUS
-- **Intel:** NEXUS is the next‑generation SDK that unifies compilation, execution, packaging, schema enforcement, and AI‑driven interpretation for the AVIS ecosystem. Version 3 establishes the law‑driven root: NEXUS.ROOT.V3, NEXUS.VERSION.FILE, NEXUS.MANIFEST, and NEXUS.INIT .
 
 ### Avis-Station
 - **Link:** https://github.com/mercwar/Avis-Station
@@ -30,10 +42,6 @@ Generated: 2026-12-27 06:20:08 UTC
 - **Link:** https://github.com/mercwar/robo-knight-inventory
 - **Intel:** Collection of Robo‑Knight assets, versions, poses, and related materials. It serves as a general storage space for images, references, and any files connected to the Robo‑Knight lineup.  No hierarchy, no strict rules just a flexible repo where anything related to Robo‑Knight can live.
 
-### Sentinel
-- **Link:** https://github.com/mercwar/Sentinel
-- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
-
 ### AI
 - **Link:** https://github.com/mercwar/AI
 - **Intel:** Build large, multi-file apps in Gemini, ChatGPT, or Claude without hitting token limits or losing track of your code. Mercwar AVIS AI Studio turns any AI chat into a structured coding workspace—organizing your project into lightweight blueprints, generating ready-to-paste setup scripts, and letting you build files one by one with simple slash cmds.
@@ -45,10 +53,6 @@ Generated: 2026-12-27 06:20:08 UTC
 ### CYHY-CMT
 - **Link:** https://github.com/mercwar/CYHY-CMT
 - **Intel:** CYHY‑CMT is the comment‑driven meta‑tool of the AVIS ecosystem — a pure‑C template engine and structural compiler assistant that transforms CYHY comment blocks into real source files, artifacts, and project scaffolding.
-
-### Constellation
-- **Link:** https://github.com/mercwar/Constellation
-- **Intel:** Constellation Gateway has free registration for git up-links .DHTML  framework for navigation. Constellation links modular nodes into a fault‑tolerant, event‑driven cluster for traffic SEO throughput and visibilty. A sidebar on any pc and built for bots, automation. Reach out and register you git.  Visitors will see your git name. It navigates git!
 
 ### AVIS-NEWS
 - **Link:** https://github.com/mercwar/AVIS-NEWS
@@ -245,8 +249,4 @@ Generated: 2026-12-27 06:20:08 UTC
 ### AI-DL
 - **Link:** https://github.com/mercwar/AI-DL
 - **Intel:** Engineered by mercwar, AI-DL is the ultimate zero-build JSON skeleton architect, recursive form hydrator, and chronological Git datalake. Forge nested schemas, crawl $ref dependency trees across /dl, and compile topologically ordered .ZIP context cartridges that let LLMs bootstrap and program themselves autonomously.
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
