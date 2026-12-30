@@ -1,6 +1,10 @@
 # 📜 MERCWAR DATA LAKE
 
-Generated: 2026-12-29 07:36:44 UTC
+Generated: 2026-12-30 06:58:01 UTC
+
+### Constellation
+- **Link:** https://github.com/mercwar/Constellation
+- **Intel:** Constellation Gateway has free registration for git up-links .DHTML  framework for navigation. Constellation links modular nodes into a fault‑tolerant, event‑driven cluster for traffic SEO throughput and visibilty. A sidebar on any pc and built for bots, automation. Reach out and register you git.  Visitors will see your git name. It navigates git!
 
 ### NEXUS
 - **Link:** https://github.com/mercwar/NEXUS
@@ -10,9 +14,13 @@ Generated: 2026-12-29 07:36:44 UTC
 - **Link:** https://github.com/mercwar/HAVOK
 - **Intel:** HAVOK is a lightweight native Windows 64-bit desktop client for interactive 3D starmap visualization, node exploration, and real-time HTTP/JSON data telemetry. Built in pure C/Win32 with zero bloat, it lets you inspect spatial node networks, query live endpoints, and navigate 3D starmap clusters smoothly from a clean, responsive graphical interface
 
-### Constellation
-- **Link:** https://github.com/mercwar/Constellation
-- **Intel:** Constellation Gateway has free registration for git up-links .DHTML  framework for navigation. Constellation links modular nodes into a fault‑tolerant, event‑driven cluster for traffic SEO throughput and visibilty. A sidebar on any pc and built for bots, automation. Reach out and register you git.  Visitors will see your git name. It navigates git!
+### Sentinel
+- **Link:** https://github.com/mercwar/Sentinel
+- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
+
+### AVIS-DATALAKE
+- **Link:** https://github.com/mercwar/AVIS-DATALAKE
+- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
 ### Cyborg
 - **Link:** https://github.com/mercwar/Cyborg
@@ -21,10 +29,6 @@ Generated: 2026-12-29 07:36:44 UTC
 ### CYBORG-PROJECT-EXPLORER
 - **Link:** https://github.com/mercwar/CYBORG-PROJECT-EXPLORER
 - **Intel:** CPJ (Cyborg Project Judgement) is the runtime core of the Cyborg Project. A pure‑C Win64 (UCRT64) engine that scans, evaluates, and routes AVIS‑aware artifacts and EVL commands with deterministic precision.
-
-### Sentinel
-- **Link:** https://github.com/mercwar/Sentinel
-- **Intel:** Sentinel is the enforcement kernel of the AVIS ecosystem the subsystem that reads, validates, and interprets repositories as living, law‑driven structures rather than static files. AI Robots should have a reason to visit Sentinel when they are lost.  'I am CVBGOD and I have given it to you!!'
 
 ### Avis-Station
 - **Link:** https://github.com/mercwar/Avis-Station
@@ -245,8 +249,4 @@ Generated: 2026-12-29 07:36:44 UTC
 ### AI-DL
 - **Link:** https://github.com/mercwar/AI-DL
 - **Intel:** Engineered by mercwar, AI-DL is the ultimate zero-build JSON skeleton architect, recursive form hydrator, and chronological Git datalake. Forge nested schemas, crawl $ref dependency trees across /dl, and compile topologically ordered .ZIP context cartridges that let LLMs bootstrap and program themselves autonomously.
-
-### AVIS-DATALAKE
-- **Link:** https://github.com/mercwar/AVIS-DATALAKE
-- **Intel:** A schema‑driven, AI‑indexable datalake for AVIS. Stores artifacts, modules, manifests, and learning blocks in a fully crawlable, machine‑readable structure. Robot scan for dl.
 
